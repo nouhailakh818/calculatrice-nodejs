@@ -5,9 +5,14 @@
   "main": "serveur.js",
   "scripts": {
     "start": "node serveur.js",
-     "build": "node --check index.js && node --check serveur.js"
+    "build": "node --check index.js && node --check serveur.js",
+        "test": "jest"
+
   },
   "dependencies": {
     "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
   }
 }
