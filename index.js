@@ -28,3 +28,4 @@ module.exports = {
     multiplication,
     division
 };
+// Test de l'automatisation CI/CD avec GitHub Webhook
