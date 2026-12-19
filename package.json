@@ -1,0 +1,13 @@
+{
+  "name": "calculatrice-nodejs",
+  "version": "1.0.0",
+  "description": "Application calculatrice avec Node.js et Express",
+  "main": "serveur.js",
+  "scripts": {
+    "start": "node serveur.js",
+     "build": "node --check index.js && node --check serveur.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
